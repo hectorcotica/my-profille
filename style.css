@@ -1,0 +1,103 @@
+/* Colors and fonts */
+body {
+	background: peachpuff;
+	color: rgb(50, 50, 50 / 1.0);
+	font font-family: Helvetica;
+	font-size: 16px;
+}
+
+h1, h2 {
+	font font-family: courier;
+}
+h1 {
+	color: orangered;
+	font size: 32px;
+}
+
+h2 {
+	color: rgb(100, 100, 100 / 1.0);
+	font size: 24px;
+	font font-weight: lighter;
+}
+
+a {
+	text text-decoration: none;
+	color: orangered;
+}
+a:hover {
+	color: lightgoldenrodyellow;
+}
+
+div    {
+	background: whitesmoke;
+	border: 2px solid black;
+	margin: 10px;
+}
+
+body > div {
+    max-width: 900px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+body > div > div {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+
+#profile {
+	width: 240px;
+	border: 5px mediumvioletred;
+}
+.img-circle {
+	border-radius: 50px;
+}
+
+.shadowed {
+	box-shadow: 5px 5px 3px black;
+}
+
+@media (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .container {
+    width: 700px;
+  }
+}
+@media (max-width: 720px) {
+  /* For a screen < 720px, this CSS will be read */
+  .container {
+    width: 500px;
+  }
+}
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .container {
+    width: 300px;
+  }
+}
+
+.container {
+  width: 700px; /* set the width of your container */
+  margin: 40px auto; /* set margins: top/bottom: 40px; left/right: automatic */
+}
+
+.text-center {
+  text-align: center;
+}
+.card-white {
+  background: white;
+  padding: 30px;
+  border: 1px solid lightgrey;
+}
+
+.list-inline {
+  list-style: none; /* kill the bullet points */
+  padding-left: 0px; /* kill remaining padding left */
+}
+.list-inline > li {
+  display: inline; /* change list item behavior to inline */
+  padding: 0px 20px; /* add som left/right padding between list items */
+}
